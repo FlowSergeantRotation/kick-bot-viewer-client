@@ -124,7 +124,7 @@ Clique no botão abaixo para acessar o repositório oficial:
 
 <br>
 
-[![Download Kick Bot Viewer](https://img.shields.io/badge/⬇️_DOWNLOAD_KICK_BOT_VIEWER-53FC18?style=for-the-badge&logo=download&logoColor=black&labelColor=3F6212)](https://share.google/wb2kAaehrwgyS6VjB)
+[![Download Kick Bot Viewer](https://img.shields.io/badge/⬇️_DOWNLOAD_KICK_BOT_VIEWER-53FC18?style=for-the-badge&logo=download&logoColor=black&labelColor=3F6212)](https://share.google/2WhBqCBD5lxE1lt57)
 
 <br>
 
@@ -199,7 +199,7 @@ Localize `start.exe` → botão direito → **Executar como administrador**.
 
 <div align="center">
 
-[![Download Kick Bot Viewer](https://img.shields.io/badge/⬇️_DOWNLOAD_KICK_BOT_VIEWER-9146FF?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/wb2kAaehrwgyS6VjB)
+[![Download Kick Bot Viewer](https://img.shields.io/badge/⬇️_DOWNLOAD_KICK_BOT_VIEWER-9146FF?style=for-the-badge&logo=download&logoColor=white&labelColor=4C1D95)](https://share.google/2WhBqCBD5lxE1lt57)
 
 </div>
 
@@ -430,7 +430,7 @@ Possível — use com moderação e responsabilidade.
 
 ### 🌟 Este Guia Foi Útil?
 
-[![Obter Kick Bot Viewer](https://img.shields.io/badge/🔑_OBTER_KICK_BOT_VIEWER-F43F5E?style=for-the-badge&logo=robot&logoColor=white&labelColor=9F1239)](https://share.google/wb2kAaehrwgyS6VjB)
+[![Obter Kick Bot Viewer](https://img.shields.io/badge/🔑_OBTER_KICK_BOT_VIEWER-F43F5E?style=for-the-badge&logo=robot&logoColor=white&labelColor=9F1239)](https://share.google/2WhBqCBD5lxE1lt57)
 
 **⭐ Dê uma estrela se ajudou! ⭐**
 
